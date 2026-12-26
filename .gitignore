@@ -1,0 +1,10 @@
+# Build output
+out/
+*.class
+
+# Python and editors
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

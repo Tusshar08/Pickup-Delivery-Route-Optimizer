@@ -1,0 +1,6 @@
+Number of Optimal Routes: 4
+Route 1: H -> P1 -> P2 -> D1 -> P3 -> D2 -> D3 -> H
+Route 2: H -> P1 -> P2 -> D1 -> P3 -> D3 -> D2 -> H
+Route 3: H -> P2 -> P1 -> D1 -> P3 -> D2 -> D3 -> H
+Route 4: H -> P2 -> P1 -> D1 -> P3 -> D3 -> D2 -> H
+Total Distance: 174.16
